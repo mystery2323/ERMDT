@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "devices": {
+      "$deviceId": {
+        ".read": "auth != null && (auth.uid == $deviceId || root.child('admins').child(auth.uid).exists())",
+        ".write": "auth != null && (auth.uid == $deviceId || root.child('admins').child(auth.uid).exists())",
+        "info": {
+          ".validate": "newData.hasChildren(['deviceId', 'deviceName', 'lastUpdated'])"
+        },
+        "logs": {
+          "sms": {
+            "$messageId": {
+              ".validate": "newData.hasChildren(['sender', 'message', 'timestamp', 'deviceId'])"
+            }
+          },
+          "calls": {
+            "$callId": {
+              ".validate": "newData.hasChildren(['phoneNumber', 'type', 'timestamp', 'deviceId'])"
+            }
+          },
+          "commands": {
+            "$commandId": {
+              ".validate": "newData.hasChildren(['command', 'result', 'timestamp', 'deviceId'])"
+            }
+          }
+        }
+      }
+    },
+    "admins": {
+      ".read": "auth != null && root.child('admins').child(auth.uid).exists()",
+      ".write": "auth != null && root.child('admins').child(auth.uid).exists()"
+    }
+  }
+}

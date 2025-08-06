@@ -1,0 +1,60 @@
+{
+  "devices": {
+    "{deviceId}": {
+      "info": {
+        "deviceId": "string",
+        "deviceName": "string", 
+        "manufacturer": "string",
+        "androidVersion": "string",
+        "apiLevel": "number",
+        "networkOperator": "string",
+        "status": "online|offline",
+        "lastSeen": "timestamp",
+        "lastUpdated": "timestamp"
+      },
+      "logs": {
+        "sms": {
+          "{messageId}": {
+            "sender": "phone_number",
+            "message": "text_content",
+            "type": "received|sent", 
+            "timestamp": "timestamp",
+            "deviceId": "string"
+          }
+        },
+        "calls": {
+          "{callId}": {
+            "phoneNumber": "phone_number",
+            "type": "incoming|outgoing|missed",
+            "duration": "seconds",
+            "timestamp": "timestamp", 
+            "deviceId": "string"
+          }
+        },
+        "commands": {
+          "{commandId}": {
+            "command": "command_text",
+            "result": "result_text",
+            "timestamp": "timestamp",
+            "deviceId": "string"
+          }
+        }
+      },
+      "notifications": {
+        "{notificationId}": {
+          "title": "string",
+          "body": "string",
+          "data": "object",
+          "timestamp": "timestamp"
+        }
+      }
+    }
+  },
+  "admins": {
+    "{userId}": {
+      "email": "admin@example.com",
+      "role": "admin",
+      "createdAt": "timestamp"
+    }
+  }
+}
