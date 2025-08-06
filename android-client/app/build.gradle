@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId "com.system.service"
-        minSdk 21
+        minSdk 23
         targetSdk 34
         versionCode 2
         versionName "2.0"
@@ -27,7 +27,6 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
         debug {
-            applicationIdSuffix ".debug"
             debuggable true
         }
     }

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.system.service.app-mergeDebugResources-35:/values-xlarge-v4/values-xlarge-v4.xml",
+            "outputFile": "com.system.service.app-mergeDebugResources-53:/values-xlarge-v4/values-xlarge-v4.xml",
             "map": [
                 {
                     "source": "/home/codespace/.gradle/caches/8.14.2/transforms/ad75ea8a3559645257025bb28cf3fe23/transformed/appcompat-1.6.1/res/values-xlarge-v4/values-xlarge-v4.xml",
